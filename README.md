@@ -1,13 +1,13 @@
 <div align="center">
-  <a href="https://github.com/Hariharan1882/AI-BASED-FOOD-DETECTION-SYSTEM">
-    <img src="https://raw.githubusercontent.com/Hariharan1882/Hariharan1882/main/assets/card-food-detection.svg" width="82%" alt="AI Food Detection System" />
-  </a>
-</div>
 
-<p align="center">
-  <a href="https://hariharan1882.github.io"><b>← Back to Full Black &amp; Red Portfolio</b></a> &nbsp;•&nbsp;
-  <a href="https://github.com/Hariharan1882"><b>GitHub Profile</b></a>
-</p>
+# AI-Based Food Detection System
+
+**AI & computer vision food detection system exploring automated food recognition & intelligent analysis.**
+
+![AI / ML](https://img.shields.io/badge/AI_%2F_ML-Computer_Vision-0ea5e9?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-In_Progress-10b981?style=for-the-badge)
+
+</div>
 
 ---
 
